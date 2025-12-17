@@ -1,0 +1,33 @@
+# Environment variables (CONTAINS API KEYS!)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Vector store data (can be regenerated)
+data/
+*.npy
+*.pkl
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documents (optional - remove if you want to include sample docs)
+documents/*.pdf
+documents/*.txt
+
+# Logs
+*.log
